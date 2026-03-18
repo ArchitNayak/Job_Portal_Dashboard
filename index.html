@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Job Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <header>
+            <h1>Job Openings</h1>
+            <div class="controls">
+                <input type="text" id="searchBar" placeholder="Search by title or company...">
+                <select id="categoryFilter">
+                    <option value="All">All Categories</option>
+                </select>
+                <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+            </div>
+        </header>
+        
+        <main id="jobContainer" class="job-grid">
+            </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
